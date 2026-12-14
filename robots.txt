@@ -1,0 +1,9 @@
+# https://www.freddyvillena.com
+User-agent: *
+Allow: /
+
+# Las rutas sin contenido real (/unsubscribe) NO se bloquean aqui a
+# proposito: llevan <meta name="robots" content="noindex">, y para leerlo Google
+# necesita poder rastrearlas. Un Disallow le impediria ver el noindex.
+
+Sitemap: https://www.freddyvillena.com/sitemap.xml
